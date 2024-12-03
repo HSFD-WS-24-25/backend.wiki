@@ -1,0 +1,1 @@
+Das gesamte Wiki zu diesem Produkt befindet sich in https://github.com/HSFD-WS-24-25/Dokumentation/wiki/
